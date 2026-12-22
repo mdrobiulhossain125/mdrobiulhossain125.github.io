@@ -1,0 +1,13 @@
+- [x] Recreate the reference site's visual layout and navigation for Md. Robiul Hossain.
+- [x] Populate home, research, teaching, projects, and printable CV with verified supplied details.
+- [x] Verify desktop and mobile navigation and rendering.
+- [x] Use the supplied portrait photo as the home page profile picture.
+- [x] Add supplied project descriptions, links and images in the requested order with a consistent minimal layout.
+- [x] Verify project images, order and links in the updated page.
+- [x] Replace the child-development research assistant entry with the supplied detailed description.
+- [x] Create a Leadership Experience page with the supplied organizations, events, volunteering and sports content.
+- [x] Create a Hobbies & Interests page with the supplied content and YouTube link.
+- [x] Add both pages to the navigation and verify desktop and mobile rendering.
+- [x] Home page card redesign and CV reference links.
+- [x] Blog list page and full blog post page with first Bangla QR post.
+- [x] Add an Awards & Recognition page after Research in the navigation with the Youth4Climate 2026 award.
